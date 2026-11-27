@@ -1,0 +1,10 @@
+// Cloudflare Workers config: serve this folder as a static website.
+// No server code; Cloudflare just hosts index.html, styles.css, script.js and assets/.
+{
+  "name": "growwith-paviarul",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "single-page-application"
+  }
+}
